@@ -232,6 +232,9 @@ Full configuration template:
 ### Site fields
 
 - `site.title`, `site.description`, `site.author` — browser/search metadata.
+- `site.titleLocalized` — optional per-language browser title, e.g.
+  `{ "en": "Han Xiao | Ocean University of China", "zh": "肖汉 | 中国海洋大学" }`;
+  falls back to `site.title`.
 - `site.navBrand` — text in the floating navigation.
 - `site.navBrandLocalized` — optional per-language navigation text, e.g.
   `{ "en": "Homepage", "zh": "个人主页" }`; falls back to `site.navBrand`.

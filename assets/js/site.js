@@ -1577,7 +1577,8 @@
 
     function applySiteMeta(site) {
       if (!site) return;
-      if (site.title) document.title = site.title;
+      const pageTitle = (site.titleLocalized && site.titleLocalized[currentLanguage]) || site.title;
+      if (pageTitle) document.title = pageTitle;
       const baseUrl = String(site.url || "").replace(/\/+$/, "");
       const absolutePath = (path) => {
         if (!path) return "";
@@ -1597,11 +1598,11 @@
         }
         meta.setAttribute("content", value);
       };
-      if (site.title) ensureMeta("og:title", site.title, "property");
+      if (pageTitle) ensureMeta("og:title", pageTitle, "property");
       if (site.description) ensureMeta("og:description", site.description, "property");
       if (site.ogImage) ensureMeta("og:image", absolutePath(site.ogImage), "property");
       if (site.url) ensureMeta("og:url", baseUrl, "property");
-      if (site.title) ensureMeta("twitter:title", site.title, "name");
+      if (pageTitle) ensureMeta("twitter:title", pageTitle, "name");
       if (site.description) ensureMeta("twitter:description", site.description, "name");
       if (site.ogImage) ensureMeta("twitter:image", absolutePath(site.ogImage), "name");
       ensureMeta("twitter:card", "summary_large_image", "name");

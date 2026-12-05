@@ -1,6 +1,7 @@
 {
   "site": {
     "title": "Your Name's Homepage",
+    "titleLocalized": { "en": "Your Name's Homepage", "zh": "你的个人主页" },
     "description": "Personal academic homepage of Your Name.",
     "author": "Your Name",
     "ownerName": "Your Name",
