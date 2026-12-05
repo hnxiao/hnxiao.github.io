@@ -60,12 +60,13 @@ Copy-paste ready templates live in
 
 ### Localized profile fields
 
-`profile.localized` may override role/research labels, affiliation, location,
-and `other` per language:
+`profile.localized` may override `name`, role/research labels, affiliation,
+location, and `other` per language:
 
 ```json
 "localized": {
   "zh": {
+    "name": "中文姓名",
     "role": "副教授",
     "affiliation": { "name": "中国海洋大学", "url": "https://www.ouc.edu.cn/" },
     "location": "山东青岛",

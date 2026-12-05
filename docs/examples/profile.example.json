@@ -48,6 +48,7 @@
 
   "localized": {
     "en": {
+      "name": "Your Name",
       "role": "Ph.D. Candidate in Computer Science @ University Name",
       "affiliation": {
         "name": "University Name",
@@ -59,6 +60,7 @@
       "interestsLabel": "Interests"
     },
     "zh": {
+      "name": "中文姓名",
       "role": "XX大学计算机科学博士候选人",
       "affiliation": {
         "name": "XX大学",

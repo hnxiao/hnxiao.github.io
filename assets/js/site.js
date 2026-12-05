@@ -1498,6 +1498,7 @@
     function buildProfileHtml(profile, sectionConfigs) {
       if (!profile) return "";
       const localized = (profile.localized && profile.localized[currentLanguage]) || {};
+      const displayName = localized.name || profile.name || "";
       const role = localized.role || profile.role || "";
       const researchLabel = localized.researchLabel || profile.researchLabel || "Research";
       const interestsLabel = localized.interestsLabel || profile.interestsLabel || "Interests";
@@ -1566,7 +1567,7 @@
       return [
         avatar,
         "<div>",
-        `  <h1 class="profile-name">${escapeHtml(profile.name || "")}</h1>`,
+        `  <h1 class="profile-name">${escapeHtml(displayName)}</h1>`,
         `  <p class="profile-role">${formatInlineMarkdown(role)}</p>`,
         profileMeta,
         quickLinksBlock,
