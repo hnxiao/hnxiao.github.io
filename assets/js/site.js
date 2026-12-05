@@ -1664,6 +1664,9 @@
       const sameAs = (Array.isArray(profile.quickLinks) ? profile.quickLinks : [])
         .map((link) => link && link.href)
         .filter((href) => /^https?:\/\//i.test(href));
+      const affiliation = localized.affiliation || profile.affiliation;
+      const research = localized.research || profile.research;
+      const email = contactEmailAddress();
       const schema = {
         "@context": "https://schema.org",
         "@type": "Person",
@@ -1672,6 +1675,15 @@
         jobTitle: localized.role || profile.role || undefined,
         image: absoluteAssetUrl(site, profile.avatar) || undefined,
         description: site && site.description,
+        affiliation: affiliation && affiliation.name
+          ? {
+            "@type": "CollegeOrUniversity",
+            name: affiliation.name,
+            url: affiliation.url || undefined
+          }
+          : undefined,
+        knowsAbout: Array.isArray(research) && research.length ? research : undefined,
+        email: email ? `mailto:${email}` : undefined,
         sameAs: sameAs.length ? sameAs : undefined
       };
       const script = document.createElement("script");

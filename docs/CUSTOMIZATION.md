@@ -275,7 +275,19 @@ Providers:
 ## 4. SEO
 
 - `site.url` feeds canonical/OG metadata and JSON-LD.
-- `robots.txt` and `sitemap.xml` should use your real domain.
-- The page injects `Person` and `ScholarlyArticle` JSON-LD automatically.
+- `robots.txt` and `sitemap.xml` should use your real domain; refresh the
+  `lastmod` value in `sitemap.xml` after significant content updates.
+- The page injects `Person` and `ScholarlyArticle` JSON-LD at runtime.
+  `index.html` also keeps a static `Person` JSON-LD block and a `<noscript>`
+  summary (profile, research interests, selected publications, contact), so
+  crawlers that do not execute JavaScript — notably Baidu — still see the core
+  content. Keep that summary in sync when the profile or selected papers change.
+- Put search-engine verification files in the repository root, e.g.
+  `BingSiteAuth.xml`, `google<hash>.html`, or `baidu_verify_<hash>.html`.
+  Alternatively paste the provider's `<meta>` verification tag into
+  `index.html`.
+- After verification, submit `https://<your-domain>/sitemap.xml` in Google
+  Search Console, Bing Webmaster Tools, and Baidu 站长平台, then request
+  indexing for the homepage.
 - `404.html` is served by GitHub Pages automatically.
 - Replace `images/og-image.png` with your own social preview image.
