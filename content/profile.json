@@ -52,7 +52,6 @@
     { "type": "email", "label": "Email", "show": false },
     { "type": "github", "href": "https://github.com/hnxiao", "label": "GitHub", "show": false },
     { "type": "cv", "href": "https://github.com/hnxiao/cv", "label": "CV", "show": false},
-    { "type": "twitter", "href": "https://x.com/", "label": "Twitter", "show": false},
     { "type": "publications", "href": "#publications", "label": "Publications", "show": false }
   ]
 }
