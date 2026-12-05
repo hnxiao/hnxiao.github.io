@@ -233,6 +233,8 @@ Full configuration template:
 
 - `site.title`, `site.description`, `site.author` — browser/search metadata.
 - `site.navBrand` — text in the floating navigation.
+- `site.navBrandLocalized` — optional per-language navigation text, e.g.
+  `{ "en": "Homepage", "zh": "个人主页" }`; falls back to `site.navBrand`.
 - `site.footerName` — footer name.
 - `site.ownerName` — the author name that is bolded in publication lists.
 - `site.url` — canonical URL and social-share URLs.

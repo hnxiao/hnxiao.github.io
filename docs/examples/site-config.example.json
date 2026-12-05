@@ -5,6 +5,7 @@
     "author": "Your Name",
     "ownerName": "Your Name",
     "navBrand": "Your Name's Homepage",
+    "navBrandLocalized": { "en": "Homepage", "zh": "个人主页" },
     "footerName": "Your Name",
     "showTemplateCredit": true,
     "showLastUpdated": true,

@@ -1613,7 +1613,8 @@
       }
       canonical.setAttribute("href", baseUrl || window.location.href);
       const brand = document.querySelector(".site-nav .nav-brand span");
-      if (brand && site.navBrand) brand.textContent = site.navBrand;
+      const brandText = (site.navBrandLocalized && site.navBrandLocalized[currentLanguage]) || site.navBrand;
+      if (brand && brandText) brand.textContent = brandText;
       const footerParagraph = document.querySelector(".site-footer p");
       if (footerParagraph) {
         const updatedSuffix = site.showLastUpdated === false || !site.lastUpdated

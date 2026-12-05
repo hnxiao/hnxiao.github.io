@@ -5,6 +5,7 @@
     "author": "Han Xiao",
     "ownerName": "Han Xiao",
     "navBrand": "Han Xiao's Homepage",
+    "navBrandLocalized": { "en": "Homepage", "zh": "个人主页" },
     "footerName": "Han Xiao",
     "showTemplateCredit": true,
     "showLastUpdated": true,
